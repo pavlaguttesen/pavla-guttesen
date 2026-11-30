@@ -327,15 +327,44 @@ footer {
 
 /* Bannere */
 
+.bannere_beskrivelse {
+  margin: 6rem 1rem 1rem;
+}
+
+.bannere_beskrivelse h1 {
+  margin-bottom: 1rem;
+}
+
 .bannere_sektion_statiske {
   display: grid;
   grid-template-columns: 1fr;
 }
 
-.bannere_mindre {
+.statiske_kvindesites,
+.statiske_retargeting {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
+  margin: 1rem auto;
+}
+
+.statiske_mindre {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.bannere_sektion_video {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.bannere_sektion_video video {
+  width: 90%;
+  height: auto;
+  margin: 0 auto;
 }
 
 
@@ -439,7 +468,7 @@ footer {
 
 .bannere_sektion_statiske {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: center;
   margin: 1.3rem auto;
   gap: 2rem;
@@ -450,10 +479,8 @@ footer {
   display: flex;
   width: 100%;
   gap: 1rem;
-}
-
-.statiske_kvindesites {
-  justify-content: flex-end;
+  margin: 0 auto;
+  justify-content: center;
 }
 
 .bannere_sektion_video {
@@ -465,7 +492,7 @@ footer {
 }
 
 .bannere_sektion_video video {
-  width: 40%;
+  width: 50%;
   height: auto;
 }
 
@@ -644,18 +671,20 @@ footer {
     gap: 40px;
   }
 
-  /* .bannere_sektion_statiske{
-    flex-direction: column;
+  .bannere_sektion_statiske {
+    flex-direction: row;
   }
-
-  .statiske_kvindesites,
   .statiske_retargeting {
-    justify-content: center;
+    justify-content: flex-end;
   }
 
-  .bannere_sektion_video {
-    flex-direction: column;
-  } */
+  .statiske_kvindesites {
+    justify-content:flex-start;
+  }
+
+  .bannere_sektion_video video {
+    width: 40%;
+  }
 }
 
 @media (min-width: 1300px) {
